@@ -1,4 +1,5 @@
 ## Authentication/Authorization
+## User Profiles
 ## Meals
 ## Meal Categories
 ## Favorite/Saved Meals
