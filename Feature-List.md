@@ -11,10 +11,13 @@
 * Update - Users can make updates to ingredients
 * Delete - Users can delete ingredients in a meal
 
+***
+
 ## Meal Categories
 ## Favorite/Saved Meals
 ## Shopping Lists
 ## Meal Planning
+
 ***
 
 ## User Profiles
