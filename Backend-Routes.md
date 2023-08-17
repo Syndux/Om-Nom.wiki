@@ -22,7 +22,7 @@
 * Require authentication: True
 * `DELETE /users/`
 
-## Meals - CRUD
+## Meals
 
 ### Create a meal
 * Require authentication: True
@@ -49,7 +49,8 @@
 * `DELETE /meals/:mealId`
 
 
-## Ingredients - CRUD
+## Ingredients
+
 ### Create ingredients
 * Require authentication: True
 * `POST /ingredients`
