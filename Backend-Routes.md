@@ -1,4 +1,5 @@
 ## Authentication/Authorization
+
 ### Endpoints that require authentication
 * Require current user to be logged in
 
@@ -18,17 +19,57 @@
 * `POST /users/login`
 
 ### User Log Out
-* Require authentication: 
+* Require authentication: True
 * `DELETE /users/`
 
 ## Meals - CRUD
-* Create - Users can add new meals
-* Read - Users can view existing meals
-* Update - Users can make updates to meals
-* Delete - Users can delete a meal
+
+### Create a meal
+* Require authentication: True
+* `POST /meals`
+
+### Read all meals
+* Require authentication: False
+* `GET /meals`
+
+### Read all meals owned by current user
+* Require authentication: True
+* `GET /meals/current`
+
+### Read details of a meal with mealId
+* Require authentication: False
+* `GET /meals/:mealId`
+
+### Edit details of a meal with mealId
+* Require authentication: True
+* `PUT /meals/:mealId`
+
+### Delete a meal with mealId
+* Require authentication: True
+* `DELETE /meals/:mealId`
+
 
 ## Ingredients - CRUD
-* Create - Users can add ingredients to meals
-* Read - Users can view ingredients for meals
-* Update - Users can make updates to ingredients
-* Delete - Users can delete ingredients in a meal
+### Create ingredients
+* Require authentication: True
+* `POST /ingredients`
+
+### Add ingredients to a meal with mealId
+* Require authentication: True
+* `POST /meal/:mealId/ingredients`
+
+### Read ingredients
+* Require authentication: False
+* `GET /ingredients`
+
+### Read ingredients for a meal with mealId
+* Require authentication: False
+* `GET /meal/:mealId/ingredients`
+
+### Update ingredient info with ingredientId
+* Require authentication: True
+* `POST /ingredient/:ingredientId`
+
+### Delete ingredient in a meal with mealId/ingredientId
+* Require authentication: True
+* `DELETE /meal/:mealId/ingredient/:ingredientId`
