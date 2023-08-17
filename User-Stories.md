@@ -1,3 +1,4 @@
+# Authentication/Authorization
 
 ## User Sign Up
 -   As an unregistered and unauthorized user, I want to create a new account on the website.
