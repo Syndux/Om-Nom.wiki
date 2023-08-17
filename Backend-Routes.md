@@ -7,14 +7,19 @@
 
 ### Get current user
 * Require authentication: False
-`GET /users/current`
+* `GET /users/current`
 
 ### User Sign Up
 * Require authentication: False
-`POST /users`
+* `POST /users`
 
 ### User Log In
+* Require authentication: False
+* `POST /users/login`
+
 ### User Log Out
+* Require authentication: 
+* `DELETE /users/`
 
 ## Meals - CRUD
 * Create - Users can add new meals
