@@ -3,7 +3,7 @@
 ## User Sign Up
 
 -   As an unregistered and unauthorized user, I want to create a new account on the website.
--   When I'm on the `/users` page:
+-   When I'm on the `/signup` page:
     -   I should be able to fill out a registration form with my email, username, and password.
     -   After successfully submitting the form, the website should create a new account for me.
     -   I should receive a confirmation message indicating that my account has been successfully created.
@@ -15,7 +15,7 @@
 ## User Log In
 
 -   As a registered and unauthorized user, I want to log in to my account.
--   When I'm on the `/users/login` page:
+-   When I'm on the `/login` page:
     -   I should be able to enter my email/username and password in the designated form.
     -   Upon successful submission of the form, the website should authenticate me and grant access to my account.
     -   So that I can use the website's functionality seamlessly.
