@@ -59,9 +59,13 @@
 * Require authentication: True
 * `POST /meal/:mealId/ingredients`
 
-## Read ingredients
+## Read all ingredients
 * Require authentication: False
 * `GET /ingredients`
+
+## Read details of an ingredient with ingredientId
+* Require authentication: False
+* `GET /ingredients/:ingredientId`
 
 ## Read ingredients for a meal with mealId
 * Require authentication: False
