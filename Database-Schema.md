@@ -1,1 +1,1 @@
-DB Schema here
+![image](https://github.com/Syndux/Om-Nom/assets/78172054/c7e7a312-65bc-471a-863c-a71ae50972f0)
