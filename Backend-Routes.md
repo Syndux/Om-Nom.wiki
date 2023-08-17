@@ -1,7 +1,20 @@
 ## Authentication/Authorization
-### Users can sign up, log in, and log out
-### Users can use a demo login
-* Users are prohibited from certain features without proper authorization
+### Endpoints that require authentication
+* Require current user to be logged in
+
+### Endpoints that require authorization
+* Require current user to have proper authorization
+
+### Get current user
+* Require authentication: False
+`GET /users/current`
+
+### User Sign Up
+* Require authentication: False
+`POST /users`
+
+### User Log In
+### User Log Out
 
 ## Meals - CRUD
 * Create - Users can add new meals
