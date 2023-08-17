@@ -1,76 +1,76 @@
-## Authentication/Authorization
+# Authentication/Authorization
 
-### Endpoints that require authentication
+## Endpoints that require authentication
 * Require current user to be logged in
 
-### Endpoints that require authorization
+## Endpoints that require authorization
 * Require current user to have proper authorization
 
-### Get current user
+## Get current user
 * Require authentication: False
 * `GET /users/current`
 
-### User Sign Up
+## User Sign Up
 * Require authentication: False
 * `POST /users`
 
-### User Log In
+## User Log In
 * Require authentication: False
 * `POST /users/login`
 
-### User Log Out
+## User Log Out
 * Require authentication: True
 * `DELETE /users/`
 
-## Meals
+# Meals
 
-### Create a meal
+## Create a meal
 * Require authentication: True
 * `POST /meals`
 
-### Read all meals
+## Read all meals
 * Require authentication: False
 * `GET /meals`
 
-### Read all meals owned by current user
+## Read all meals owned by current user
 * Require authentication: True
 * `GET /meals/current`
 
-### Read details of a meal with mealId
+## Read details of a meal with mealId
 * Require authentication: False
 * `GET /meals/:mealId`
 
-### Edit details of a meal with mealId
+## Edit details of a meal with mealId
 * Require authentication: True
 * `PUT /meals/:mealId`
 
-### Delete a meal with mealId
+## Delete a meal with mealId
 * Require authentication: True
 * `DELETE /meals/:mealId`
 
 
-## Ingredients
+# Ingredients
 
-### Create ingredients
+## Create ingredients
 * Require authentication: True
 * `POST /ingredients`
 
-### Add ingredients to a meal with mealId
+## Add ingredients to a meal with mealId
 * Require authentication: True
 * `POST /meal/:mealId/ingredients`
 
-### Read ingredients
+## Read ingredients
 * Require authentication: False
 * `GET /ingredients`
 
-### Read ingredients for a meal with mealId
+## Read ingredients for a meal with mealId
 * Require authentication: False
 * `GET /meal/:mealId/ingredients`
 
-### Update ingredient info with ingredientId
+## Update ingredient info with ingredientId
 * Require authentication: True
 * `POST /ingredient/:ingredientId`
 
-### Delete ingredient in a meal with mealId/ingredientId
+## Delete ingredient in a meal with mealId/ingredientId
 * Require authentication: True
 * `DELETE /meal/:mealId/ingredient/:ingredientId`
