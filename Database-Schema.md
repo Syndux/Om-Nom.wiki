@@ -1,1 +1,1 @@
-![image](https://github.com/Syndux/Om-Nom/assets/78172054/5f078807-faa0-4fe3-93a0-85962ffde7a6)
+![image](https://github.com/Syndux/Om-Nom/assets/78172054/5784c7f3-8fec-4b1a-b507-f0ac23e757e7)
