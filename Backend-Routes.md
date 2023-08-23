@@ -19,7 +19,7 @@
 * `POST /users/login`
 
 ## User Log Out
-* Require authentication: True
+* Require authentication: False
 * `DELETE /users/`
 
 # Meals
