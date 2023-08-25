@@ -73,8 +73,8 @@
 
 ## Update ingredient info with ingredientId
 * Require authentication: True
-* `POST /ingredient/:ingredientId`
+* `POST /ingredients/:ingredientId`
 
 ## Delete ingredient in a meal with mealId/ingredientId
 * Require authentication: True
-* `DELETE /meals/:mealId/ingredient/:ingredientId`
+* `DELETE /meals/:mealId/ingredients/:ingredientId`
