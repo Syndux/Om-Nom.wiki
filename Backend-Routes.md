@@ -55,7 +55,7 @@
 * Require authentication: True
 * `POST /ingredients`
 
-## Create ingredients for a meal with mealId
+## Create ingredient for a meal with mealId
 * Require authentication: True
 * `POST /meals/:mealId/ingredients/:ingredientId`
 
