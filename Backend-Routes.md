@@ -40,10 +40,6 @@
 * Require authentication: False
 * `GET /meals/:mealId`
 
-## Read ingredients for a meal with mealId
-* Require authentication: False
-* `GET /meals/:mealId/ingredients`
-
 ## Edit details of a meal with mealId
 * Require authentication: True
 * `PUT /meals/:mealId`
@@ -62,6 +58,10 @@
 ## Add ingredients to a meal with mealId
 * Require authentication: True
 * `POST /meals/:mealId/ingredients`
+
+## Read ingredients for a meal with mealId
+* Require authentication: False
+* `GET /meals/:mealId/ingredients`
 
 ## Read all ingredients
 * Require authentication: False
