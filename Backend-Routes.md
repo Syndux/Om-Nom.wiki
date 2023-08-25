@@ -57,7 +57,7 @@
 
 ## Add ingredients to a meal with mealId
 * Require authentication: True
-* `POST /meal/:mealId/ingredients`
+* `POST /meals/:mealId/ingredients`
 
 ## Read all ingredients
 * Require authentication: False
@@ -69,7 +69,7 @@
 
 ## Read ingredients for a meal with mealId
 * Require authentication: False
-* `GET /meal/:mealId/ingredients`
+* `GET /meals/:mealId/ingredients`
 
 ## Update ingredient info with ingredientId
 * Require authentication: True
@@ -77,4 +77,4 @@
 
 ## Delete ingredient in a meal with mealId/ingredientId
 * Require authentication: True
-* `DELETE /meal/:mealId/ingredient/:ingredientId`
+* `DELETE /meals/:mealId/ingredient/:ingredientId`
