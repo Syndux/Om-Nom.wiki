@@ -24,27 +24,27 @@
 
 # Meals
 
-## **R** ead all meals owned by current user
+## Read all meals owned by current user
 * Require authentication: True
 * `GET /meals/current`
 
-## **R**ead details of a meal with mealId
+## Read details of a meal with mealId
 * Require authentication: False
 * `GET /meals/:mealId`
 
-## **U**pdate/Edit details of a meal with mealId
+## Update/Edit details of a meal with mealId
 * Require authentication: True
 * `PUT /meals/:mealId`
 
-## **D**elete a meal with mealId
+## Delete a meal with mealId
 * Require authentication: True
 * `DELETE /meals/:mealId`
 
-## **R**ead all meals
+## Read all meals
 * Require authentication: False
 * `GET /meals`
 
-## **C**reate a meal
+## Create a meal
 * Require authentication: True
 * `POST /meals`
 
