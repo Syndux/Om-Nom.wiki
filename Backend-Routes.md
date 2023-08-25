@@ -24,7 +24,7 @@
 
 # Meals
 
-## **R**ead all meals owned by current user
+## **R** ead all meals owned by current user
 * Require authentication: True
 * `GET /meals/current`
 
