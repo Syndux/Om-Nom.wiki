@@ -71,7 +71,7 @@
 * Require authentication: False
 * `GET /meals/:mealId/ingredients`
 
-## Update ingredient info with ingredientId
+## Update ingredient info in a meal with mealId/ingredientId
 * Require authentication: True
 * `POST /ingredients/:ingredientId`
 
