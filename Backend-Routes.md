@@ -24,48 +24,44 @@
 
 # Meals
 
-## Create a meal
-* Require authentication: True
-* `POST /meals`
-
-## Read all meals
-* Require authentication: False
-* `GET /meals`
-
-## Read all meals owned by current user
+## **R**ead all meals owned by current user
 * Require authentication: True
 * `GET /meals/current`
 
-## Read details of a meal with mealId
+## **R**ead details of a meal with mealId
 * Require authentication: False
 * `GET /meals/:mealId`
 
-## Edit details of a meal with mealId
+## **U**pdate/Edit details of a meal with mealId
 * Require authentication: True
 * `PUT /meals/:mealId`
 
-## Delete a meal with mealId
+## **D**elete a meal with mealId
 * Require authentication: True
 * `DELETE /meals/:mealId`
 
+## **R**ead all meals
+* Require authentication: False
+* `GET /meals`
+
+## **C**reate a meal
+* Require authentication: True
+* `POST /meals`
+
 
 # Ingredients
-
-## Create ingredients - TBD
-* Require authentication: True
-* `POST /ingredients`
 
 ## Create ingredient for a meal with mealId
 * Require authentication: True
 * `POST /meals/:mealId/ingredients/:ingredientId`
 
+## Delete ingredient in a meal with mealId/ingredientId
+* Require authentication: True
+* `DELETE /meals/:mealId/ingredients/:ingredientId`
+
 ## Read ingredients for a meal with mealId
 * Require authentication: False
 * `GET /meals/:mealId/ingredients`
-
-## Read all ingredients
-* Require authentication: False
-* `GET /ingredients`
 
 ## Read details of an ingredient with ingredientId
 * Require authentication: False
@@ -75,6 +71,10 @@
 * Require authentication: True
 * `POST /ingredients/:ingredientId`
 
-## Delete ingredient in a meal with mealId/ingredientId
+## Read all ingredients
+* Require authentication: False
+* `GET /ingredients`
+
+## Create ingredients - TBD
 * Require authentication: True
-* `DELETE /meals/:mealId/ingredients/:ingredientId`
+* `POST /ingredients`
