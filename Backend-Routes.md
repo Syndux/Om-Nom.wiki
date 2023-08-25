@@ -55,6 +55,10 @@
 * Require authentication: True
 * `POST /meals/:mealId/ingredients/:ingredientId`
 
+## Update ingredient info in a meal with mealId/ingredientId
+* Require authentication: True
+* `PUT /meals/:mealId/ingredients/:ingredientId`
+
 ## Delete ingredient in a meal with mealId/ingredientId
 * Require authentication: True
 * `DELETE /meals/:mealId/ingredients/:ingredientId`
@@ -66,10 +70,6 @@
 ## Read details of an ingredient with ingredientId
 * Require authentication: False
 * `GET /ingredients/:ingredientId`
-
-## Update ingredient info in a meal with mealId/ingredientId
-* Require authentication: True
-* `POST /ingredients/:ingredientId`
 
 ## Read all ingredients
 * Require authentication: False
