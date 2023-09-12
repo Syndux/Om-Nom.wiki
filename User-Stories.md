@@ -28,44 +28,44 @@
 	    -   After logging out, I should be redirected to the login page or a homepage.
 	    -   This ensures that my account remains secure and prevents unauthorized access.
 
-# Meals - CRUD
+# Foods - CRUD
 
-## Create a Meal
--   As a logged-in user, I want to create a new meal.
-	-   When I'm on the `/meals/new` page:
-    -   I should be able to provide details such as the meal name, description, cuisine, and image-url in a clear form.
-    -   Upon successfully creating the meal, the website should (maybe) notify me of the success and redirect me to the meal's details page.
-    -   This allows me to share my meal creations with others.
+## Create a Food
+-   As a logged-in user, I want to create a new food.
+	-   When I'm on the `/foods/new` page:
+    -   I should be able to provide details such as the food name, description, cuisine, and image-url in a clear form.
+    -   Upon successfully creating the food, the website should (maybe) notify me of the success and redirect me to the food's details page.
+    -   This allows me to share my food creations with others.
 
-## Read Meals
--   As a user of the website, I want to browse through all available meals.
-	-   When I visit the `/meals` page:
-	    -   I should see a list of all meals available on the website, with each meal's name and a brief description displayed.
-	    -   This helps me explore the variety of meals offered on the platform.
+## Read Foods
+-   As a user of the website, I want to browse through all available foods.
+	-   When I visit the `/foods` page:
+	    -   I should see a list of all foods available on the website, with each food's name and a brief description displayed.
+	    -   This helps me explore the variety of foods offered on the platform.
 
--   As a logged-in user, I want to see a list of meals that I've created.
-	-   When I navigate to the `/meals/current` page:
-	    -   I expect to see a list of meals that I own, including their names and descriptions.
-	    -   This allows me to quickly access and manage my created meals.
+-   As a logged-in user, I want to see a list of foods that I've created.
+	-   When I navigate to the `/foods/current` page:
+	    -   I expect to see a list of foods that I own, including their names and descriptions.
+	    -   This allows me to quickly access and manage my created foods.
 
--   As a user of the website, I want to view the details of a specific meal.
-	-   When I visit the `/meals/:mealId` page:
-	    -   I should see details about the meal, including its name, description, cuisine, and possibly an image.
-	    -   This helps me learn more about the meal.
+-   As a user of the website, I want to view the details of a specific food.
+	-   When I visit the `/foods/:foodId` page:
+	    -   I should see details about the food, including its name, description, cuisine, and possibly an image.
+	    -   This helps me learn more about the food.
 
-## Edit Details of a Meal
--   As a logged-in user, I want to edit the details of a meal I've created.
-	-   When I'm on the `/meals/:mealId/edit` page:
-	    -   I should be able to modify the existing details of the meal, such as its name, description, or preparation instructions.
-	    -   After successfully updating the meal, I should (maybe) receive confirmation and be redirected to the meal's updated details page.
-	    -   This enables me to keep my meal information up to date.
+## Edit Details of a Food
+-   As a logged-in user, I want to edit the details of a food I've created.
+	-   When I'm on the `/foods/:foodId/edit` page:
+	    -   I should be able to modify the existing details of the food, such as its name, description, or preparation instructions.
+	    -   After successfully updating the food, I should (maybe) receive confirmation and be redirected to the food's updated details page.
+	    -   This enables me to keep my food information up to date.
 
-## Delete a Meal with mealId
--   As a logged-in user, I want to delete a meal I no longer want to keep.
-	-   When I'm on the `/meals/:mealId` or `/meals/:mealId/edit` page:
+## Delete a Food with foodId
+-   As a logged-in user, I want to delete a food I no longer want to keep.
+	-   When I'm on the `/foods/:foodId` or `/foods/:foodId/edit` page:
 	    -   I should see a "Delete" button that, when clicked, prompts me to confirm the deletion.
-	    -   Upon confirming, the website should delete the meal and (maybe) notify me of the success and redirect me to a relevant page.
-	    -   This helps me manage and remove meals I no longer need.
+	    -   Upon confirming, the website should delete the food and (maybe) notify me of the success and redirect me to a relevant page.
+	    -   This helps me manage and remove foods I no longer need.
 
 # Ingredients - CRUD
 
@@ -75,10 +75,10 @@
 	    -   I should be able to input details such as the ingredient's name, category, and any relevant notes.
 	    -   After successfully adding an ingredient, the website should (maybe) confirm the addition and redirect me to the ingredients list.
 
--   As a logged-in user, I want to add ingredients to a specific meal.
-	-   When I'm on the `/meal/:mealId/edit` page:
-	    -   I should be able to select ingredients from a list to add to the meal.
-	    -   After successfully adding ingredients, the website should (maybe) notify me of the success and redirect me back to the meal's details.
+-   As a logged-in user, I want to add ingredients to a specific food.
+	-   When I'm on the `/food/:foodId/edit` page:
+	    -   I should be able to select ingredients from a list to add to the food.
+	    -   After successfully adding ingredients, the website should (maybe) notify me of the success and redirect me back to the food's details.
 
 ## Read Ingredients
 -   As a user of the website, I want to browse through a list of available ingredients.
@@ -91,10 +91,10 @@
 		- I expect to see the ingredient's details.
 		- This helps me learn more about the ingredient and its use.
 
--   As a user of the website, I want to view the ingredients used in a specific meal.
-	-   When I visit the `/meal/:mealId/` page:
-	    -   I should see a list of ingredients that are used in the specified meal, along with their details.
-	    -   This helps me understand the components of the meal.
+-   As a user of the website, I want to view the ingredients used in a specific food.
+	-   When I visit the `/food/:foodId/` page:
+	    -   I should see a list of ingredients that are used in the specified food, along with their details.
+	    -   This helps me understand the components of the food.
 
 ## Update Ingredient Info with ingredientId
 -   As a logged-in user, I want to edit the details of an ingredient.
@@ -102,9 +102,9 @@
 	    -   I should be able to modify the existing details of the ingredient, such as its name, category, or notes.
 	    -   Upon successfully updating the ingredient, the website should (maybe) confirm the update and redirect me to the ingredient's details.
 
-## Delete Ingredient in a Meal with mealId/ingredientId
--   As a logged-in user, I want to remove an ingredient from a specific meal.
-	-   When I'm on the `/meal/:mealId/` or `/ingredients/:ingredientId/edit` page:
+## Delete Ingredient in a Food with foodId/ingredientId
+-   As a logged-in user, I want to remove an ingredient from a specific food.
+	-   When I'm on the `/food/:foodId/` or `/ingredients/:ingredientId/edit` page:
 	    -   I should see a "Remove" button that, when clicked, prompts me to confirm the removal.
-	    -   After confirming, the website should remove the ingredient from the meal and (maybe) notify me of the success.
-	    -   This allows me to adjust the ingredients of a meal to my liking.
+	    -   After confirming, the website should remove the ingredient from the food and (maybe) notify me of the success.
+	    -   This allows me to adjust the ingredients of a food to my liking.
