@@ -22,50 +22,50 @@
 * Require authentication: False
 * `DELETE /users/`
 
-# Meals
+# Foods
 
-## Read all meals owned by current user
+## Read all foods owned by current user
 * Require authentication: True
-* `GET /meals/current`
+* `GET /foods/current`
 
-## Read details of a meal with mealId
+## Read details of a food with foodId
 * Require authentication: False
-* `GET /meals/:mealId`
+* `GET /foods/:foodId`
 
-## Update/Edit details of a meal with mealId
+## Update/Edit details of a food with foodId
 * Require authentication: True
-* `PUT /meals/:mealId`
+* `PUT /foods/:foodId`
 
-## Delete a meal with mealId
+## Delete a food with foodId
 * Require authentication: True
-* `DELETE /meals/:mealId`
+* `DELETE /foods/:foodId`
 
-## Read all meals
+## Read all foods
 * Require authentication: False
-* `GET /meals`
+* `GET /foods`
 
-## Create a meal
+## Create a food
 * Require authentication: True
-* `POST /meals`
+* `POST /foods`
 
 
 # Ingredients
 
-## Create ingredient for a meal with mealId
+## Create ingredient for a food with foodId
 * Require authentication: True
-* `POST /meals/:mealId/ingredients/:ingredientId`
+* `POST /foods/:foodId/ingredients/:ingredientId`
 
-## Update ingredient info in a meal with mealId/ingredientId
+## Update ingredient info in a food with foodId/ingredientId
 * Require authentication: True
-* `PUT /meals/:mealId/ingredients/:ingredientId`
+* `PUT /foods/:foodId/ingredients/:ingredientId`
 
-## Delete ingredient in a meal with mealId/ingredientId
+## Delete ingredient in a food with foodId/ingredientId
 * Require authentication: True
-* `DELETE /meals/:mealId/ingredients/:ingredientId`
+* `DELETE /foods/:foodId/ingredients/:ingredientId`
 
-## Read ingredients for a meal with mealId
+## Read ingredients for a food with foodId
 * Require authentication: False
-* `GET /meals/:mealId/ingredients`
+* `GET /foods/:foodId/ingredients`
 
 ## Read details of an ingredient with ingredientId
 * Require authentication: False
