@@ -71,10 +71,18 @@
 * Require authentication: False
 * `GET /ingredients/:ingredientId`
 
+## Update details of an ingredient with ingredientId
+* Require authentication: True
+* `PUT /ingredients/:ingredientId`
+
+## Delete an ingredient with ingredientId
+* Require authentication: True
+* `DELETE /ingredients/:ingredientId`
+
 ## Read all ingredients
 * Require authentication: False
 * `GET /ingredients`
 
-## Create ingredients - TBD
+## Create new ingredient
 * Require authentication: True
 * `POST /ingredients`
